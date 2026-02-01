@@ -1,5 +1,5 @@
 ---
-description: Proceed to the next step in the Fovy workflow
+description: Proceed to the next step in the Universal Social Assistant workflow
 ---
 
 1. This command is used during the Universal Social Assistant workflow.

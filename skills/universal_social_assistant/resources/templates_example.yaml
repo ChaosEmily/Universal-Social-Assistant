@@ -11,7 +11,7 @@ templates:
       - name: 犀利觀點風
         style: "Strong logic, thought-provoking, focused on 'gold sentences'. Challenges common assumptions. Uses 💡."
 
-  - category: Fovy_Report
+  - category: Professional_Report
     names:
       - name: 專業洞察風
         style: "Precise, objective yet sincere, authoritative. Starts with data and ends with a human observation. Uses 📊."

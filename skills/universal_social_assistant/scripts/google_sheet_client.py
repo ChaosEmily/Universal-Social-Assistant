@@ -14,7 +14,7 @@ SCOPES = [
 def load_config():
     # Helper to find and load config.json
     current_dir = os.path.dirname(os.path.abspath(__file__))
-    # Look up 3 levels: scripts -> fovy_social_assistant -> skills -> ProjectRoot
+    # Look up 3 levels: scripts -> universal_social_assistant -> skills -> ProjectRoot
     project_root = os.path.abspath(os.path.join(current_dir, "../../../"))
     config_path = os.path.join(project_root, "config.json")
     
