@@ -74,11 +74,29 @@
 
 ## 🌍 如何客製化您的品牌？
 
-本工具採 **配置驅動 (Config-Driven)** 設計，您可以輕鬆切換不同品牌：
+本工具採 **配置驅動 (Config-Driven)** 設計，您可以輕鬆切換不同品牌。請依照以下「三步驟」進行設定：
 
-1. **建立人設**：複製 `skills/universal_social_assistant/resources/persona_example.md`，修改為您的品牌人設。
-2. **建立風格**：複製 `skills/universal_social_assistant/resources/templates_example.yaml`，定義您的貼文風格。
-3. **更新配置**：在 `brand_config.json` 中指向您新建立的檔案，並修改 `brand_name`。
+#### 1. 建立您的人設 (Persona)
+*   **位置**：找到 `skills/universal_social_assistant/resources/` 資料夾。
+*   **動作**：複製 `persona_example.md` 這個檔案，並將複本重新命名（例如 `my_brand_persona.md`）。
+*   **編輯**：打開新檔案，用白話文描述您的品牌角色（例如：「你是一個幽默的科技顧問...」）。
+
+#### 2. 建立您的風格 (Templates)
+*   **位置**：同樣在 `resources/` 資料夾中。
+*   **動作**：複製 `templates_example.yaml` 這個檔案，並重新命名（例如 `my_templates.yaml`）。
+*   **編輯**：參考裡面的格式，修改或增加您想要的貼文風格（例如：「犀利觀點風」、「溫暖陪伴風」）。
+
+#### 3. 告訴系統使用新設定
+*   **位置**：回到專案最外層，打開 `brand_config.json`。
+*   **編輯**：將路徑修改為您剛剛建立的檔案名稱。
+    ```json
+    {
+      "brand_name": "您的品牌名稱",
+      "persona_path": "skills/universal_social_assistant/resources/my_brand_persona.md",
+      "templates_path": "skills/universal_social_assistant/resources/my_templates.yaml",
+      ...
+    }
+    ```
 
 ---
 
