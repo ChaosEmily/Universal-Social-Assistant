@@ -1,0 +1,11 @@
+{
+  "brand_name": "你的品牌/團隊",
+  "persona_path": "skills/universal_social_assistant/resources/persona_example.md",
+  "templates_path": "skills/universal_social_assistant/resources/templates_example.yaml",
+  "writing_rules": [
+    "字數限制: 最少 130 字，最多 150 字",
+    "視覺排版: 使用 1 - 2 個 Emoji，適量換行",
+    "標點符號: 一律使用「全形」標點符號",
+    "禁語: 嚴禁「不是...，而是...」、「不只是...，更是...」等句型"
+  ]
+}

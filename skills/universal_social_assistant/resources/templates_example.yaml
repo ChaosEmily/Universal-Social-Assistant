@@ -1,0 +1,22 @@
+templates:
+  - category: Dev_Progress
+    names:
+      - name: 戰友陪伴風
+        style: "Emotional, warm, emphasizing 'walking together'. Uses words like '我們', '一起', '陪伴'."
+      - name: 激勵熱血風
+        style: "Energetic, passionate, emphasizing 'combat readiness'. Short, impactful sentences. Uses ⚡️ or 🔥."
+  
+  - category: Industry_Insights
+    names:
+      - name: 犀利觀點風
+        style: "Strong logic, thought-provoking, focused on 'gold sentences'. Challenges common assumptions. Uses 💡."
+
+  - category: Fovy_Report
+    names:
+      - name: 專業洞察風
+        style: "Precise, objective yet sincere, authoritative. Starts with data and ends with a human observation. Uses 📊."
+
+  - category: Brand_Image
+    names:
+      - name: 溫暖同伴風
+        style: "Casual cafe chat style. Friendly, honest, slightly humorous. Uses ✨ or ☕️."
