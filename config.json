@@ -1,6 +1,6 @@
 {
-  "target_sheet_url": "https://docs.google.com/spreadsheets/d/1BxyGZhdAZtjM0QFQxgE_ZVPguN7f121ugPSKQRqUTw8/edit?usp=sharing",
-  "google_drive_folder_url": "https://drive.google.com/drive/folders/1mloQIpYp7I8_5bvGzuJlsHnCPMxZiRZm?usp=sharing",
+  "target_sheet_url": "PASTE_YOUR_GOOGLE_SHEET_URL_HERE",
+  "google_drive_folder_url": "PASTE_YOUR_GOOGLE_DRIVE_FOLDER_URL_HERE",
   "media_folder": "./media",
   "brand_config_path": "brand_config.json",
   "credentials_path": "service_account.json"
