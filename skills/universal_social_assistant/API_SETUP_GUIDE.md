@@ -47,7 +47,25 @@
    - 點擊資料夾名稱旁的選單 > **Share (共用)**。
    - 貼上 Email，權限設為 **Viewer (檢視者)** (若需要上傳檔案則設為 Editor)，點擊 **Send**。
 
-## 6. 提供檔案與配置
+## 6. 準備 Google Sheet 格式
+您的 Google Sheet **第一列 (Row 1)** 必須包含以下標題 (Headers)，程式才能正確寫入資料。請複製並填入 A1 到 L1 儲存格：
+
+| 欄位 (A-L) | 標題名稱 (Header) | 用途說明 |
+| :--- | :--- | :--- |
+| A | **Row_ID** | 自動編號 (程式會自動讀取最大值 +1) |
+| B | **Post_Time** | 貼文生成時間 |
+| C | **Category** | 貼文分類 (如 Dev_Progress) |
+| D | **Pain_Point** | 痛點描述 |
+| E | **Topic_Outline** | 主題大綱 |
+| F | **Key_Data** | 關鍵數據/資訊 |
+| G | **Is_Approved** | 是否核准 (預留欄位) |
+| H | **AI_Content** | **AI 生成的完整文案** |
+| I | **Media_URL** | 搭配的雲端圖片連結 |
+| J | **Status** | 狀態 (預設寫入 "Unpublish") |
+| K | **Threads_URL** | (選填) 發布後的連結 |
+| L | **Error_Log** | (選填) 錯誤紀錄 |
+
+## 7. 提供檔案與配置
 請將專案中的 `service_account_example.json` 複製並重新命名為 `service_account.json`。
 
 > ⚠️ **注意**：接著請將您下載的 JSON 金鑰內容，**覆蓋 (Overwrite)** 到這個新的 `service_account.json` 中。
